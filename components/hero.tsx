@@ -128,13 +128,13 @@ export function Hero() {
               initial={{ opacity: 0, y: 18 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.28 }}
-              className="mt-12 flex w-full max-w-full flex-col items-stretch gap-3 sm:mt-14 md:mt-10 md:flex-row md:items-center"
+              className="mt-12 flex w-full max-w-full flex-col items-stretch gap-3 sm:mt-14 md:mt-10"
             >
               <Button
                 asChild
                 variant="whatsapp"
                 size="xl"
-                className="w-full justify-center shadow-[0_18px_40px_-14px_rgba(37,211,102,0.65)] md:w-auto"
+                className="w-full justify-center shadow-[0_18px_40px_-14px_rgba(37,211,102,0.65)]"
               >
                 <a
                   href={WHATSAPP_CONSULTA_URL}
@@ -146,12 +146,11 @@ export function Hero() {
                 </a>
               </Button>
 
-              {/* Secondary only from md — keeps mobile fold clean */}
               <Button
                 asChild
                 variant="secondary"
                 size="xl"
-                className="hidden bg-white/80 backdrop-blur-sm md:inline-flex"
+                className="w-full justify-center bg-white/80 backdrop-blur-sm"
               >
                 <a href="#servicios">
                   Ver Servicios y Cobertura
@@ -221,13 +220,6 @@ export function Hero() {
               <p className="mt-2 font-display text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-slate-500">
                 Mamá de alumna · Pilar
               </p>
-              <a
-                href="#servicios"
-                className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-sky-950 transition hover:text-ocean md:hidden"
-              >
-                Ver Servicios y Cobertura
-                <ArrowDown className="h-4 w-4" />
-              </a>
             </div>
           </aside>
         </div>
